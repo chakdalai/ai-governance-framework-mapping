@@ -2,7 +2,7 @@
 
 Cross-framework mapping analysis for 7 AI compliance frameworks used in financial services.
 
-This repository documents the connections — direct, structural, and derived — between the major AI governance frameworks. The goal is to help compliance professionals understand how these frameworks relate to each other and where gaps exist.
+This repository documents the connections — direct, structural, and derived — between the major AI governance frameworks. The goal is to help Governance, Risk & Compliance professionals understand how these frameworks relate to each other and where gaps exist.
 
 ---
 
